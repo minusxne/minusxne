@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="34" viewBox="0 0 274 34" role="img" aria-label="portfolio - work in progress">
+  <rect x=".5" y=".5" width="273" height="33" fill="#000" stroke="#fff"/>
+  <text x="16.2" y="22" fill="#fff" textLength="75.6" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">portfolio</text>
+  <rect x="108" y="4" width="162" height="26" fill="#fff"/>
+  <text x="121.8" y="22" fill="#000" textLength="134.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">work in progress</text>
+</svg>
